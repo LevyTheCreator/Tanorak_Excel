@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="ClosedXML" Version="0.105.1" />
+    <PackageReference Include="FreeSpire.XLS" Version="16.4.0" />
   </ItemGroup>
 
 </Project>
